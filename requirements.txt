@@ -1,0 +1,10 @@
+# Core dependencies
+boto3>=1.28.0
+numpy>=1.24.0
+streamlit>=1.28.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# Testing dependencies
+pytest>=7.4.0
+hypothesis>=6.88.0
